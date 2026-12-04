@@ -1,28 +1,20 @@
 # Jeban Sam Raj — Developer Portfolio
 
-A personal developer portfolio built with ASP.NET Core MVC, Bootstrap 5 and custom CSS.
+Personal portfolio website published as a static site using GitHub Pages. The repository also retains the ASP.NET Core MVC source project.
 
-## Requirements
-- .NET 10 SDK
-- Internet connection for Bootstrap and Google Fonts CDN assets
+## Publish
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, select **GitHub Actions** as the source.
+3. The workflow in `.github/workflows/pages.yml` deploys the site automatically on pushes to `main`.
+4. The public URL will be `https://jebansamraj.github.io/developer-portfolio/`.
 
-## Run locally
-```bash
-dotnet restore
-dotnet run
-```
-Open the local URL printed by the .NET CLI.
+## Local preview
+Open `index.html` in a browser, or serve the repository folder with any static web server.
 
-## Before publishing
-1. Confirm the experience wording and contact details are accurate.
-2. Add your actual LinkedIn profile URL and reviewed resume.
-3. Add project links only when each project is functional.
-4. Do not include employer-owned source code, screenshots, schemas, customer data or confidential implementation details.
+## Before sharing with recruiters
+- Verify the experience and contact details.
+- Add a LinkedIn profile URL and reviewed resume.
+- Update project statuses as each demo becomes functional.
+- Never publish employer-owned source code, screenshots, schemas, customer data or confidential implementation details.
 
-## Independent projects
-- FinFlow — fintech customer onboarding demo
-- StockPilot — inventory management demo
-- LeadFlow — CRM demo
-- API Sentinel — API health dashboard
-
-The planned projects are not claims of completed production work.
+The website is a static presentation layer. The existing ASP.NET Core MVC project remains in the repository but is not what GitHub Pages executes.
